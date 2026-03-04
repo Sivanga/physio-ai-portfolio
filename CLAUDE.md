@@ -13,5 +13,6 @@ Hard rules:
 Repo conventions:
 - Skills live in /skills/<skill_name>/SKILL.md
 - Clinic-specific facts live in /knowledge/*.md
-- Examples live in each skill’s /examples
-- Tests live in each skill’s /tests
+- Shared knowledge files use symlinks (do not duplicate)
+- Examples live in each skill's /examples
+- Tests live in each skill's /tests
