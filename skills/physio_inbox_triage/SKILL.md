@@ -1,4 +1,4 @@
-# Skill: physio_inbox_triage
+# Skill: physio-inbox-triage
 
 ## Purpose
 Triage inbound emails for a physiotherapy clinic:
